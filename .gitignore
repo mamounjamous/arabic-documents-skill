@@ -1,0 +1,18 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Scratch / generated output
+/tmp/
+/out/
+*.tmp
+
+# Python (for future v2 scripts)
+__pycache__/
+*.pyc
+.venv/
+venv/
